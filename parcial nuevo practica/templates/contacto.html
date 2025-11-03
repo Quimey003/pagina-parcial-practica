@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="styles (1).css">
+    <link rel="icon" href="../assets/gamerzone.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="imagen">
+            <a href="../index.html">
+                <img src="../assets/gamerzone.jpg" alt="logo de la pagina" class="imagen-img">
+            </a>
+            <h2>GAMER ZONE</h2>
+        </div>
+        <div class="search-container">
+            <form class="search_form">
+                <input type="text" class="search-input" placeholder="buscar juegos, consolas, accesorios...">
+                <button type="submit" class="search-btn">
+                    <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <nav>
+            <a href="Playstation1.html">Playstation1</a>
+            <a href="Playstation2.html">Playstation2</a>
+            <a href="Playstation3.html">Playstation3</a>
+            <a href="Playstation4.html">Playstation4</a>
+            <a href="contacto.html">contacto</a>
+        </nav>
+        <div class="hamburger-menu">
+            <button class="hamburger-btn" onclick="toggleMenu()">☰</button>
+            <div class="hamburger-menu-content" id="myMenu">
+                <a href="../index.html"><i class="fas fa-home"></i>Inicio</a>
+                <a href="Playstation1.html"><i class="fas fa-gamepad"></i>PlayStation 1</a>
+                <a href="Playstation2.html"><i class="fas fa-gamepad"></i>PlayStation 2</a>
+                <a href="Playstation3.html"><i class="fas fa-gamepad"></i>PlayStation 3</a>
+                <a href="Playstation4.html"><i class="fas fa-gamepad"></i>PlayStation 4</a>
+                <div class="menu-divider"></div>
+                <a href="contacto.html"><i class="fas fa-envelope"></i>Contacto</a>
+                <a href="#"><i class="fas fa-user"></i>Mi cuenta</a>
+                <a href="carrito.html"><i class="fas fa-shopping-cart"></i>Carrito</a>
+                <div class="menu-divider"></div>
+                <a href="#"><i class="fas fa-cog"></i>Configuración</a>
+                <a href="#"><i class="fas fa-question-circle"></i>Ayuda</a>
+            </div>
+        </div>
+        <div class="menu-overlay" id="menuOverlay"></div>
+    </header>
+
+    <main class="main">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h1>Contáctanos</h1>
+                <p>¿Tienes preguntas sobre nuestros juegos o consolas? ¡Estamos aquí para ayudarte!</p>
+            </div>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <i class="fas fa-check-circle"></i>
+                ¡Mensaje enviado con éxito! Te responderemos pronto.
+            </div>
+
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="apellido">Apellido *</label>
+                        <input type="text" id="apellido" name="apellido" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="asunto">Asunto *</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Selecciona un asunto</option>
+                        <option value="consulta-general">Consulta General</option>
+                        <option value="soporte-tecnico">Soporte Técnico</option>
+                        <option value="compras">Consultas de Compra</option>
+                        <option value="garantia">Garantía y Devoluciones</option>
+                        <option value="sugerencias">Sugerencias</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="consola">Consola de interés</label>
+                    <select id="consola" name="consola">
+                        <option value="">Selecciona una consola</option>
+                        <option value="playstation1">PlayStation 1</option>
+                        <option value="playstation2">PlayStation 2</option>
+                        <option value="playstation3">PlayStation 3</option>
+                        <option value="playstation4">PlayStation 4</option>
+                        <option value="playstation5">PlayStation 5</option>
+                        <option value="xbox">Xbox</option>
+                        <option value="nintendo">Nintendo</option>
+                        <option value="pc">PC Gaming</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    Enviar Mensaje
+                </button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Información de Contacto</h3>
+                <div class="contact-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Godoy Cruz, Mendoza, Argentina</span>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+54 2617460340</span>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@gamerzone.com</span>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Lun - Vie: 9:00 - 22:00 </span>
+                    <span>sabado-domingo: 9:00 - 18:00</span>
+                </div>
+                 <div class="contact-info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>sabado-domingo: 9:00 - 18:00</span>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://discord.com" target="_blank">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://youtube.com" target="_blank">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-col">
+                <h3>Acerca de</h3>
+                <ul>
+                    <li><a href="#">Quiénes somos</a></li>
+                    <li><a href="#">Empleo</a></li>
+                    <li><a href="#">Términos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Redes sociales</h3>
+                <ul>
+                    <li><a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-legal">
+            © 2025 Gamer Zone. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="../script/main.js"></script>
+
+</body>
+
+</html>

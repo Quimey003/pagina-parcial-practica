@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>playstation4</title>
+    <link rel="stylesheet" href="styles (1).css">
+    <link rel="icon" href="../assets/joystick ps4.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="imagen">
+            <a href="../index.html">
+                <img src="../assets/gamerzone.jpg" alt="logo de la pagina" class="imagen-img">
+            </a>
+            <h2>GAMER ZONE</h2>
+        </div>
+        <div class="search-container">
+            <form class="search_form" onsubmit="return false;">
+                <input type="text" class="search-input" id="searchInput"
+                    placeholder="buscar juegos, consolas, accesorios..." oninput="searchGames()">
+                <button type="button" class="search-btn" onclick="searchGames()">
+                    <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-widht="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <nav>
+            <a href="Playstation1.html">playstation1</a>
+            <a href="Playstation2.html">playstation2</a>
+            <a href="Playstation3.html">playstation3</a>
+            <a href="Playstation4.html">playstation4</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <div class="hamburguer-menu">
+            <button class="hamburger-btn" onclick="toggleMenu()">☰</button>
+            <div class="hamburger-menu-content" id="myMenu">
+                <a href="Playstation1.html"><i class="fas fa-gamepad"></i>playstation1</a>
+                <a href="Playstation2.html"><i class="fas fa-gamepad"></i>playstation2</a>
+                <a href="Playstation4.html"><i class="fas fa-gamepad"></i>playstation4</a>
+                <div class="menu-divider"></div>
+                <a href="contacto.html"><i class="fas fa-envelope"></i>Contacto</a>
+                <a href="#"><i class="fas fa-user"></i>Mi cuenta</a>
+                <a href="carrito.html"><i class="fas fa-shopping-cart"></i>Carrito</a>
+                <div class="menu-divider"></div>
+                <a href="#"><i class="fas fa-cog"></i>Configuracion</a>
+                <a href="#"><i class="fas fa-question-circle"></i>Ayuda</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1 class="hero-title">Clásicos PlayStation</h1>
+            <p class="hero-subtitle">Revive la magia de los juegos que marcaron una generación</p>
+        </section>
+
+        <div class="games-container">
+            <div class="game-card">
+                <div class="retro-badge">PS4 Slayer Edition</div>
+                <h2 class="game-title">Doom Eternal</h2>
+
+                <div class="image-container">
+                    <img src="../assets/doom.jpeg" alt="black - Captura del juego" class="game-image">
+                </div>
+
+                <div class="game-description">
+                    <strong>Doom Eternal</strong> es una experiencia frenética, brutal y gloriosamente caótica que
+                    redefine los juegos de disparos en primera persona modernos. Desarrollado por id Software y lanzado
+                    en 2020, esta secuela directa de Doom (2016) nos pone de nuevo en la armadura del Doom Slayer, el
+                    guerrero definitivo en una guerra sangrienta contra las hordas del infierno. Esta vez, la batalla no
+                    se limita a las instalaciones de Marte o el infierno: la propia Tierra ha caído bajo el dominio
+                    demoníaco, y es tu deber liberarla.
+
+                    Lo que diferencia a Doom Eternal es su ritmo implacable: no hay lugar para esconderse ni para
+                    quedarse quieto. El combate se basa en una danza mortal de movimiento constante, tiros de precisión
+                    y brutalidad visceral. Cada enemigo es una amenaza única y requiere tácticas específicas para ser
+                    eliminado eficientemente, fomentando una jugabilidad estratégica a máxima velocidad. Las mecánicas
+                    de glory kills, lanzallamas, motosierra y el gancho de carne del Super Shotgun elevan la agresión
+                    táctica a un nuevo nivel, haciendo que el jugador se sienta como un verdadero dios de la guerra
+                    moderna.
+
+                    El diseño de niveles es vertical, expansivo y lleno de secretos, ofreciendo exploración y narrativa
+                    ambiental sin perder la intensidad. A nivel artístico y sonoro, Doom Eternal brilla con una
+                    dirección brutalista, demonios grotescamente bellos y una banda sonora de heavy metal compuesta por
+                    Mick Gordon que convierte cada enfrentamiento en un concierto de destrucción pura. Con modos
+                    adicionales como Battlemode y desafíos de maestro nivel, este juego no solo es una secuela digna,
+                    sino una cumbre del género FPS.
+                </div>
+
+                <div class="game-info">
+                    <div class="info-item">
+                        <div class="info-label">Año</div>
+                        <div class="info-value">2020</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Género</div>
+                        <div class="info-value">accion/shooter en primera persona</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Jugadores</div>
+                        <div class="info-value">1</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Rating</div>
+                        <div class="info-value">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <div class="retro-badge">PS4 Legend Reborn</div>
+                <h2 class="game-title">God of War</h2>
+                <div class="image-container">
+                    <img src="../assets/god of war.jpeg" alt="Tomb Raider - Lara Croft en acción" class="game-image">
+                </div>
+
+                <div class="game-description">
+                    <strong>God of War</strong> (2018) marca un renacimiento monumental en la saga del dios de la
+                    guerra. Desarrollado por Santa Monica Studio, este título abandona la mitología griega para abrazar
+                    la nórdica, y con ello, redefine por completo a su protagonista, Kratos. Ahora más sabio, más
+                    introspectivo y acompañado por su joven hijo Atreus, Kratos debe aprender a ser padre mientras
+                    enfrenta criaturas mitológicas, dioses y sus propios demonios internos. La historia gira en torno al
+                    viaje de ambos para esparcir las cenizas de la madre de Atreus en la cima más alta de los Nueve
+                    Reinos, un viaje que se transforma en una epopeya íntima y salvaje.
+
+                    A diferencia de las entregas anteriores, esta nueva versión ofrece una perspectiva en tercera
+                    persona sobre el hombro, más cercana, que refuerza la conexión emocional entre los personajes y el
+                    jugador. El combate es más táctico y pesado, con un hacha mística llamada Leviatán que puede ser
+                    lanzada y regresada al estilo Thor, y un sistema de habilidades profundo y personalizable. La
+                    narrativa se presenta sin cortes, en una toma continua que eleva la inmersión a niveles
+                    cinematográficos nunca antes vistos en videojuegos.
+
+                    El mundo semiabierto permite una exploración rica en lore nórdico, con encuentros opcionales tan
+                    impresionantes como los obligatorios. Atreus no solo es un acompañante útil en combate, sino también
+                    una herramienta narrativa clave que humaniza a Kratos y le da una nueva dimensión emocional. El
+                    juego fue aclamado por su equilibrio entre acción brutal, diseño artístico impresionante y una
+                    historia conmovedora que gira en torno a la paternidad, la pérdida y el legado.
+                </div>
+
+                <div class="game-info">
+                    <div class="info-item">
+                        <div class="info-label">Año</div>
+                        <div class="info-value">2018</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Género</div>
+                        <div class="info-value">accion/aventura</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Jugadores</div>
+                        <div class="info-value">1</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Rating</div>
+                        <div class="info-value">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-col">
+                <h3>Acerca de</h3>
+                <ul>
+                    <li><a href="#">Quienes somos</li>
+                    <li><a href="#">Empleo</li>
+                    <li><a href="#">Terminos</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Redes sociales</h3>
+                <ul>
+                    <li><a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    </li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    </li>
+                    <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+            <div class="footer-legal">
+                © 2025 Gamer Zone Todos los derechos reservados.
+            </div>
+    </footer>
+
+    <script src="../script/main.js"></script>
+
+</body>
+
+
+</html>

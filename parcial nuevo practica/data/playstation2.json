@@ -1,0 +1,62 @@
+[
+  {
+    "name": "RESIDENT EVIL 4",
+    "console": "playstation2",
+    "genre": "zombies-horror",
+    "image": "assets/resident evil 4.jpeg",
+    "price": 15.0,
+    "description": "Un thriller de survival horror donde Leon Kennedy debe rescatar a la hija del presidente en un pueblo infectado.",
+    "detailLink": "templates/Playstation2.html",
+    "year": 2005,
+    "developer": "Capcom",
+    "rating": 4.8
+  },
+  {
+    "name": "BLACK",
+    "console": "playstation2",
+    "genre": "shooter",
+    "image": "assets/black.jpeg",
+    "price": 4.36,
+    "description": "Shooter táctico en primera persona con armas realistas y destructibilidad ambiental para combates intensos.",
+    "detailLink": "templates/Playstation2.html",
+    "year": 2006,
+    "developer": "Criterion Games",
+    "rating": 4.0
+  },
+  {
+    "name": "GOD OF WAR II",
+    "console": "playstation2",
+    "genre": "accion-aventura",
+    "image": "assets/black.jpeg",
+    "price": 12.99,
+    "description": "Kratos regresa en una épica aventura de venganza contra los dioses del Olimpo con combates brutales y puzzles desafiantes.",
+    "detailLink": "templates/Playstation2.html",
+    "year": 2007,
+    "developer": "Santa Monica Studio",
+    "rating": 4.9
+  },
+  {
+    "name": "GRAN TURISMO 4",
+    "console": "playstation2",
+    "genre": "carreras",
+    "image": "assets/black.jpeg",
+    "price": 9.99,
+    "description": "El simulador de conducción definitivo con cientos de vehículos, docenas de circuitos y un realismo sin precedentes.",
+    "detailLink": "templates/Playstation2.html",
+    "year": 2004,
+    "developer": "Polyphony Digital",
+    "rating": 4.7
+  },
+  {
+    "name": "SHADOW OF THE COLOSSUS",
+    "console": "playstation2",
+    "genre": "aventura",
+    "image": "assets/black.jpeg",
+    "price": 14.50,
+    "description": "Una aventura minimalista donde debes derrotar a 16 colosos gigantes en un mundo vasto y desolado para salvar a tu amada.",
+    "detailLink": "templates/Playstation2.html",
+    "year": 2005,
+    "developer": "Team Ico",
+    "rating": 4.8
+  }
+]

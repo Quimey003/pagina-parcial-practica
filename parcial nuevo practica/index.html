@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamer zone</title>
+    <link rel="stylesheet" href="templates/styles (1).css">
+    <link rel="icon" href="assets/gamerzone.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="imagen">
+            <a href="index.html">
+                <img src="assets/gamerzone.jpg" alt="logo de la pagina" class="imagen-img">
+            </a>
+            <h2>GAMER ZONE</h2>
+        </div>
+        <div class="search-container">
+            <form class="search_form" onsubmit="return false;">
+                <input type="text" class="search-input" id="searchInput"
+                    placeholder="buscar juegos, consolas, accesorios..." oninput="searchGames()">
+                <button type="button" class="search-btn" onclick="searchGames()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <nav>
+            <a href="templates/Playstation1.html">playstation1</a>
+            <a href="templates/Playstation2.html">playstation2</a>
+            <a href="templates/Playstation3.html">playstation3</a>
+            <a href="templates/Playstation4.html">playstation4</a>
+            <a href="templates/contacto.html">Contacto</a>
+        </nav>
+        <div class="hamburguer-menu">
+            <button class="hamburger-btn" onclick="toggleMenu()">☰</button>
+            <div class="hamburger-menu-content" id="myMenu">
+                <a href="templates/Playstation1.html"><i class="fas fa-gamepad"></i>playstation1</a>
+                <a href="templates/Playstation2.html"><i class="fas fa-gamepad"></i>playstation2</a>
+                <a href="templates/Playstation3.html"><i class="fas fa-gamepad"></i>playstation3</a>
+                <a href="templates/Playstation4.html"><i class="fas fa-gamepad"></i>playstation4</a>
+                <div class="menu-divider"></div>
+                <a href="templates/contacto.html"><i class="fas fa-envelope"></i>Contacto</a>
+                <a href="#"><i class="fas fa-user"></i>Mi cuenta</a>
+                <a href="templates/carrito.html">
+                    <i class="fas fa-shopping-cart"></i> Carrito <span id="cart-count" class="cart-count"></span>
+                </a>
+                <div class="menu-divider"></div>
+                <a href="#"><i class="fas fa-cog"></i>Configuracion</a>
+                <a href="#"><i class="fas fa-question-circle"></i>Ayuda</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container" style="background-image: url('assets/pa la paginilla.jpg'); background-size: cover; background-position: center; padding: 20px; border-radius: 10px;">
+            <h1>
+                <span>G</span><span>A</span><span>M</span><span>E</span><span>R</span>
+                <span>Z</span><span>O</span><span>N</span><span>E</span>
+            </h1>
+            <p>Tu destino definitivo para explorar el universo gaming. Desde los clásicos retro que marcaron historia
+                hasta las últimas novedades que están revolucionando la industria. Descubre épicas aventuras, shooters
+                adrenalínicos, mundos fantásticos y experiencias que te mantendrán pegado al control por horas.
+                ¡Prepárate para vivir la emoción del gaming como nunca antes!</p>
+        </div>
+        <div class="search-results" id="searchResults">
+            <h3>Resultados de la busqueda <button class="clear-search" onclick="clearSearch()">limpiar busqueda</button>
+            </h3>
+            <div id="searchResultsContainer"></div>
+        </div>
+        <div class="container2" id="gamesContainer"></div>
+    </main>
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-col">
+                <h3>Acerca de</h3>
+                <ul>
+                    <li><a href="#">Quienes somos</li>
+                    <li><a href="#">Empleo</li>
+                    <li><a href="#">Terminos</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Redes sociales</h3>
+                <ul>
+                    <li><a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    </li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    </li>
+                    <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+            <div class="footer-legal">
+                © 2025 Gamer Zone Todos los derechos reservados.
+            </div>
+    </footer>
+
+    <script src="script/main.js"></script>
+
+</body>
+
+</html>

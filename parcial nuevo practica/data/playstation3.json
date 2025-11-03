@@ -1,0 +1,62 @@
+[
+  {
+    "name": "AC REVELATION",
+    "console": "playstation3",
+    "genre": "accion",
+    "image": "assets/ac revelations.jpeg",
+    "price": 6.71,
+    "description": "Vive la última aventura de Ezio Auditore en Constantinopla, mezclando historia, acción y parkour épico.",
+    "detailLink": "templates/Playstation3.html",
+    "year": 2011,
+    "developer": "Ubisoft",
+    "rating": 4.3
+  },
+  {
+    "name": "UNCHARTED",
+    "console": "playstation3",
+    "genre": "aventura",
+    "image": "assets/uncharted.jpeg",
+    "price": 8.99,
+    "description": "Acompaña a Nathan Drake en una aventura cinematográfica llena de acción, tesoros y peligros por todo el mundo.",
+    "detailLink": "templates/Playstation3.html",
+    "year": 2007,
+    "developer": "Naughty Dog",
+    "rating": 4.7
+  },
+  {
+    "name": "THE LAST OF US",
+    "console": "playstation3",
+    "genre": "accion-aventura",
+    "image": "assets/uncharted.jpeg",
+    "price": 15.99,
+    "description": "Sobrevive en un mundo post-apocalíptico con Joel y Ellie en una emotiva historia de supervivencia y conexión humana.",
+    "detailLink": "templates/Playstation3.html",
+    "year": 2013,
+    "developer": "Naughty Dog",
+    "rating": 4.9
+  },
+  {
+    "name": "RED DEAD REDEMPTION",
+    "console": "playstation3",
+    "genre": "accion-aventura",
+    "image": "assets/uncharted.jpeg",
+    "price": 12.99,
+    "description": "Explora el salvaje oeste como John Marston en esta épica historia de redención, traición y supervivencia.",
+    "detailLink": "templates/Playstation3.html",
+    "year": 2010,
+    "developer": "Rockstar Games",
+    "rating": 4.8
+  },
+  {
+    "name": "GRAND THEFT AUTO V",
+    "console": "playstation3",
+    "genre": "accion-aventura",
+    "image": "assets/uncharted.jpeg",
+    "price": 14.99,
+    "description": "Vive la vida criminal en Los Santos con tres protagonistas diferentes en un mundo abierto lleno de posibilidades.",
+    "detailLink": "templates/Playstation3.html",
+    "year": 2013,
+    "developer": "Rockstar Games",
+    "rating": 4.9
+  }
+]

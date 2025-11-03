@@ -1,0 +1,62 @@
+[
+  {
+    "name": "CHORIZO PELEON",
+    "console": "playstation1",
+    "genre": "pelea",
+    "image": "assets/chorizo peleon.jpeg",
+    "price": 11.58,
+    "description": "Un divertido juego de pelea callejera con personajes únicos y combates intensos llenos de acción y humor.",
+    "detailLink": "templates/Playstation1.html",
+    "year": 1998,
+    "developer": "Konami",
+    "rating": 4.2
+  },
+  {
+    "name": "TOMB RAIDER",
+    "console": "playstation1",
+    "genre": "aventura",
+    "image": "assets/tomb raider.webp",
+    "price": 9.89,
+    "description": "Acompaña a Lara Croft en aventuras arqueológicas llenas de puzzles, acrobacias y tesoros antiguos por descubrir.",
+    "detailLink": "templates/Playstation1.html",
+    "year": 1996,
+    "developer": "Core Design",
+    "rating": 4.5
+  },
+  {
+    "name": "CRASH BANDICOOT",
+    "console": "playstation1",
+    "genre": "plataformas",
+    "image": "assets/chorizo peleon.jpeg",
+    "price": 12.99,
+    "description": "Ayuda a Crash a derrotar al Dr. Neo Cortex en esta aventura de plataformas llena de niveles desafiantes y personajes memorables.",
+    "detailLink": "templates/Playstation1.html",
+    "year": 1996,
+    "developer": "Naughty Dog",
+    "rating": 4.7
+  },
+  {
+    "name": "FINAL FANTASY VII",
+    "console": "playstation1",
+    "genre": "rpg",
+    "image": "assets/chorizo peleon.jpeg",
+    "price": 14.99,
+    "description": "Únete a Cloud Strife y su grupo de rebeldes en una épica aventura para salvar el planeta de la malvada corporación Shinra.",
+    "detailLink": "templates/Playstation1.html",
+    "year": 1997,
+    "developer": "Square",
+    "rating": 4.9
+  },
+  {
+    "name": "METAL GEAR SOLID",
+    "console": "playstation1",
+    "genre": "accion-sigilo",
+    "image": "assets/chorizo peleon.jpeg",
+    "price": 13.50,
+    "description": "Infiltra una instalación nuclear como Solid Snake en esta revolucionaria aventura de sigilo con una narrativa cinematográfica.",
+    "detailLink": "templates/Playstation1.html",
+    "year": 1998,
+    "developer": "Konami",
+    "rating": 4.8
+  }
+]

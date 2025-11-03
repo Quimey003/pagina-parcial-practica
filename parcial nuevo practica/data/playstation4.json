@@ -1,0 +1,62 @@
+[
+  {
+    "name": "GOD OF WAR",
+    "console": "playstation4",
+    "genre": "accion-aventura",
+    "image": "assets/god of war.jpeg",
+    "price": 19.99,
+    "description": "Kratos regresa en una nueva aventura nórdica junto a su hijo Atreus, enfrentando dioses y monstruos en un viaje épico.",
+    "detailLink": "templates/Playstation4.html",
+    "year": 2018,
+    "developer": "Santa Monica Studio",
+    "rating": 4.9
+  },
+  {
+    "name": "SPIDER-MAN",
+    "console": "playstation4",
+    "genre": "accion-aventura",
+    "image": "assets/spiderman.jpeg",
+    "price": 24.99,
+    "description": "Balancéate por Nueva York como Spider-Man en una aventura llena de acción, villanos icónicos y una historia emotiva.",
+    "detailLink": "templates/Playstation4.html",
+    "year": 2018,
+    "developer": "Insomniac Games",
+    "rating": 4.8
+  },
+  {
+    "name": "HORIZON ZERO DAWN",
+    "console": "playstation4",
+    "genre": "accion-rpg",
+    "image": "assets/horizon.jpeg",
+    "price": 18.99,
+    "description": "Explora un mundo post-apocalíptico dominado por máquinas como Aloy, una cazadora que busca descubrir su pasado.",
+    "detailLink": "templates/Playstation4.html",
+    "year": 2017,
+    "developer": "Guerrilla Games",
+    "rating": 4.7
+  },
+  {
+    "name": "BLOODBORNE",
+    "console": "playstation4",
+    "genre": "accion-rpg",
+    "image": "assets/bloodborne.jpeg",
+    "price": 16.99,
+    "description": "Enfréntate a horrores lovecraftianos en la ciudad gótica de Yharnam en este desafiante juego de acción y rol.",
+    "detailLink": "templates/Playstation4.html",
+    "year": 2015,
+    "developer": "FromSoftware",
+    "rating": 4.8
+  },
+  {
+    "name": "THE LAST OF US PART II",
+    "console": "playstation4",
+    "genre": "accion-aventura",
+    "image": "assets/tlou2.jpeg",
+    "price": 29.99,
+    "description": "Continúa la historia de Ellie en un mundo devastado, en un viaje de venganza y redención con consecuencias morales.",
+    "detailLink": "templates/Playstation4.html",
+    "year": 2020,
+    "developer": "Naughty Dog",
+    "rating": 4.8
+  }
+]

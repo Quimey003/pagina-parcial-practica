@@ -1,0 +1,83 @@
+[
+  {
+    "name": "CHORIZO PELEON",
+    "console": "playstation1",
+    "genre": "pelea",
+    "image": "assets/chorizo peleon.jpeg",
+    "price": 11.58,
+    "description": "Un divertido juego de pelea callejera con personajes únicos y combates intensos llenos de acción y humor.",
+    "detailLink": "templates/Playstation1.html"
+  },
+  {
+    "name": "TOMB RAIDER",
+    "console": "playstation1",
+    "genre": "aventura",
+    "image": "assets/tomb raider.webp",
+    "price": 9.89,
+    "description": "Acompaña a Lara Croft en aventuras arqueológicas llenas de puzzles, acrobacias y tesoros antiguos por descubrir.",
+    "detailLink": "templates/Playstation1.html"
+  },
+  {
+    "name": "RESIDENT EVIL 4",
+    "console": "playstation2",
+    "genre": "zombies-horror",
+    "image": "assets/resident evil 4.jpeg",
+    "price": 15.0,
+    "description": "Un thriller de survival horror donde Leon Kennedy debe rescatar a la hija del presidente en un pueblo infectado.",
+    "detailLink": "templates/Playstation2.html"
+  },
+  {
+    "name": "BLACK",
+    "console": "playstation2",
+    "genre": "shooter",
+    "image": "assets/black.jpeg",
+    "price": 4.36,
+    "description": "Shooter táctico en primera persona con armas realistas y destructibilidad ambiental para combates intensos.",
+    "detailLink": "templates/Playstation2.html"
+  },
+  {
+    "name": "AC REVELATION",
+    "console": "playstation3",
+    "genre": "accion",
+    "image": "assets/ac revelations.jpeg",
+    "price": 6.71,
+    "description": "Vive la última aventura de Ezio Auditore en Constantinopla, mezclando historia, acción y parkour épico.",
+    "detailLink": "templates/Playstation3.html"
+  },
+  {
+    "name": "UNCHARTED",
+    "console": "playstation3",
+    "genre": "aventura",
+    "image": "assets/uncharted.jpeg",
+    "price": 10.0,
+    "description": "Sigue a Nathan Drake en aventuras cinematográficas llenas de tesoros perdidos, acción y paisajes espectaculares.",
+    "detailLink": "templates/Playstation3.html"
+  },
+  {
+    "name": "GOD OF WAR",
+    "console": "playstation4",
+    "genre": "accion",
+    "image": "assets/god of war.jpeg",
+    "price": 49.99,
+    "description": "Kratos y su hijo Atreus emprenden un viaje épico por la mitología nórdica lleno de combates brutales.",
+    "detailLink": "templates/Playstation4.html"
+  },
+  {
+    "name": "DOOM ETERNAL",
+    "console": "playstation4",
+    "genre": "shooter",
+    "image": "assets/doom.jpeg",
+    "price": 23.99,
+    "description": "Shooter frenético en primera persona donde debes eliminar hordas de demonios con armas devastadoras en Marte.",
+    "detailLink": "templates/Playstation4.html"
+  },
+  {
+    "name": "FORTNITE",
+    "console": "pc",
+    "genre": "battle royale",
+    "image": "assets/fortnite.jpeg",
+    "price": 0.0,
+    "description": "Battle Royale gratuito donde 100 jugadores luchan por ser el último en pie construyendo y combatiendo.",
+    "detailLink": "templates/pc.html"
+  }
+]

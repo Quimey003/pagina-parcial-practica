@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>plastation1</title>
+    <link rel="stylesheet" href="styles (1).css">
+    <link rel="icon" href="../assets/joystick ps1.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="imagen">
+            <a href="../index.html">
+                <img src="../assets/gamerzone.jpg" alt="logo de la pagina"
+                    class="imagen-img">
+            </a>
+            <h2>GAMER ZONE</h2>
+        </div>
+        <div class="search-container">
+            <form class="search_form" onsubmit="return false;">
+                <input type="text" class="search-input" id="searchInput"
+                    placeholder="buscar juegos, consolas, accesorios..." oninput="searchGames()">
+                <button type="button" class="search-btn" onclick="searchGames()">
+                    <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-widht="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <nav>
+            <a href="Playstation1.html">PLAYSTATION1</a>
+            <a href="Playstation2.html">PLAYSTATION2</a>
+            <a href="Playstation3.html">PLAYSTATION3</a>
+            <a href="Playstation4.html">PLAYSTATION4</a>
+            <a href="contacto.html">CONTACTO</a>
+        </nav>
+        <div class="hamburguer-menu">
+            <button class="hamburger-btn" onclick="toggleMenu()">☰</button>
+            <div class="hamburger-menu-content" id="myMenu">
+                <a href="Playstation1.html"><i class="fas fa-gamepad"></i>PLAYSTATION1</a>
+                <a href="Playstation2.html"><i class="fas fa-gamepad"></i>PLAYSTATION2</a>
+                <a href="Playstation3.html"><i class="fas fa-gamepad"></i>PLAYSTATION3</a>
+                <a href="Playstation4.html"><i class="fas fa-gamepad"></i>PLAYSTATION4</a>
+                <div class="menu-divider"></div>
+                <a href="contacto.html"><i class="fas fa-envelope"></i>CONTACTO</a>
+                <a href="#"><i class="fas fa-user"></i>MI CUENTA</a>
+                <a href="carrito.html"><i class="fas fa-shopping-cart"></i>CARRITO</a>
+                <div class="menu-divider"></div>
+                <a href="#"><i class="fas fa-cog"></i>CONFIGURACION</a>
+                <a href="#"><i class="fas fa-question-circle"></i>AYUDA</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1 class="hero-title">Clásicos PlayStation</h1>
+            <p class="hero-subtitle">Revive la magia de los juegos que marcaron una generación</p>
+        </section>
+
+        <div class="games-container">
+            <!-- Chorizo Peleón -->
+            <div class="game-card">
+                <div class="retro-badge">PSX Classic</div>
+                <h2 class="game-title">Chorizo Peleón</h2>
+
+                <div class="image-container">
+                    <img src="../assets/chorizo peleon.jpeg" alt="Chorizo Peleón - Captura del juego"
+                        class="game-image">
+                </div>
+
+                <div class="game-description">
+                    <strong>Chorizo Peleón</strong> es un clásico de lucha underground que marcó época en PlayStation 1.
+                    Este juego nos transporta a las calles más salvajes donde los luchadores más rudos se enfrentan en
+                    combates sin cuartel. Con gráficos pixelados que se convirtieron en icónicos y una jugabilidad
+                    adictiva, Chorizo Peleón ofrece una experiencia de combate única con movimientos especiales
+                    devastadores y finishers brutales.
+                    <br><br>
+                    La historia sigue a varios luchadores callejeros, cada uno con sus propias motivaciones y técnicas
+                    de combate. Desde el poderoso Chorizo, maestro de los golpes contundentes, hasta los ágiles
+                    luchadores que dominan las artes marciales orientales. El juego incluye múltiples escenarios
+                    destructibles, desde callejones oscuros hasta rings improvisados en fábricas abandonadas.
+                </div>
+                
+
+                <div class="game-info">
+                    <div class="info-item">
+                        <div class="info-label">Año</div>
+                        <div class="info-value">1997</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Género</div>
+                        <div class="info-value">Lucha</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Jugadores</div>
+                        <div class="info-value">1-2</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Rating</div>
+                        <div class="info-value">★★★★☆</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tomb Raider -->
+            <div class="game-card">
+                <div class="retro-badge">PSX Legend</div>
+                <h2 class="game-title">Tomb Raider</h2>
+
+                <div class="image-container">
+                    <img src="../assets/tomb raider.webp" alt="Tomb Raider - Lara Croft en acción" class="game-image">
+                </div>
+
+                <div class="game-description">
+                    <strong>Tomb Raider</strong> revolucionó el mundo de los videojuegos cuando debutó en PlayStation 1,
+                    introduciendo a la icónica Lara Croft y estableciendo el género de aventura-acción en 3D. Este juego
+                    pionero nos lleva a través de antiguas tumbas, templos perdidos y ruinas arqueológicas llenas de
+                    trampas mortales, acertijos complejos y criaturas peligrosas.
+                    <br><br>
+                    La aventura comienza en Perú, donde Lara busca el misterioso Scion de Atlántida. Con gráficos
+                    poligonales innovadores para su época, controles precisos y una banda sonora atmosférica, Tomb
+                    Raider estableció el estándar para los juegos de exploración. Los jugadores deben dominar saltos
+                    acrobáticos, resolver puzzles ingeniosamente diseñados y enfrentar enemigos tanto humanos como
+                    sobrenaturales en una experiencia que cambió la industria para siempre.
+                </div>
+
+                <div class="game-info">
+                    <div class="info-item">
+                        <div class="info-label">Año</div>
+                        <div class="info-value">1996</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Género</div>
+                        <div class="info-value">Aventura</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Jugadores</div>
+                        <div class="info-value">1</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Rating</div>
+                        <div class="info-value">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-col">
+                <h3>Acerca de</h3>
+                <ul>
+                    <li><a href="#">Quienes somos</li>
+                    <li><a href="#">Empleo</li>
+                    <li><a href="#">Terminos</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Redes sociales</h3>
+                <ul>
+                    <li><a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    </li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    </li>
+                    <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+            <div class="footer-legal">
+                © 2025 Gamer Zone Todos los derechos reservados.
+            </div>
+    </footer>
+
+    <script src="../main.js"></script>
+
+</body>
+
+
+</html>
